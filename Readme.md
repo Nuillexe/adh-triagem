@@ -8,9 +8,17 @@
 ![Vercel](https://img.shields.io/badge/Prod-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Demo-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
-<p align="center">
-  <img src="docs/images/logo_adh.png" alt="Logo da ADH" width="200">
-</p>
+## 📑 Índice
+
+- [Descrição do projeto](#-Descrição-do-projeto)
+- [Contexto da Ação](#-contexto-da-ação)
+- [Status e Ambientes Disponíveis](#-status-e-ambientes-disponíveis)
+- [Perspectivas de evolução](#-perspectivas-de-evolução)
+- [Funcionalidades e demonstração](#-funcionalidades-e-demonstração-da-aplicação)
+- [Segurança e privacidade](#-segurança-e-privacidade)
+- [Screenshots](#-screenshots)
+- [Setup](#-setup)
+- [Considerações finais](#considerações-finais)
 
 ## Descrição do projeto
 
