@@ -10,11 +10,12 @@
 
 ## 📑 Índice
 
-- [Descrição do projeto](#-Descrição-do-projeto)
+- [Descrição do projeto](#-descrição-do-projeto)
 - [Contexto da Ação](#-contexto-da-ação)
 - [Status e Ambientes Disponíveis](#-status-e-ambientes-disponíveis)
 - [Perspectivas de evolução](#-perspectivas-de-evolução)
 - [Funcionalidades e demonstração](#-funcionalidades-e-demonstração-da-aplicação)
+- [Arquitetura](#-arquitetura)
 - [Segurança e privacidade](#-segurança-e-privacidade)
 - [Screenshots](#-screenshots)
 - [Setup](#-setup)
@@ -39,7 +40,7 @@ O sistema possui dois ambientes independentes, permitindo a utilização oficial
 | **Produção** | Vercel | PostgreSQL (Neon) | Uso oficial pela equipe da ADH Conquista, com armazenamento dos dados operacionais. |
 | **Demonstração** | Render | SQLite | Ambiente público destinado à exploração e avaliação das funcionalidades, sem interferência na base oficial. |
 
-🔗 **[Acessar versão demonstrativa](INSIRA_A_URL_DA_DEMO)**
+🔗 **[Acessar versão demonstrativa](https://adh-triagem.onrender.com)**
 
 > **Observação:** Os dados disponibilizados na versão demonstrativa são fictícios e foram gerados com auxílio de inteligência artificial, não correspondendo a registros reais de participantes.
 
@@ -62,6 +63,11 @@ Entre as possíveis áreas de expansão, destacam-se:
 - **Geração de estatísticas:** consolidação e apresentação dos dados registrados, auxiliando na análise das informações coletadas.
 - **Exportação de relatórios em PDF:** geração de documentos contendo os registros e as estatísticas da triagem.
 
+## 🏛️ Arquitetura
+
+O sistema foi construído sobre o padrão **MVT (Model-View-Template)** do Django, estruturado em módulos independentes para autenticação, triagem e geração de relatórios, com isolamento completo entre os bancos de dados de produção (PostgreSQL) e demonstração (SQLite).
+
+📄 **[Ver documentação completa da arquitetura](docs/ARCHITECTURE.md)** *(estrutura de diretórios, topologia de ambientes e decisões técnicas)*.
 ## 🔐 Segurança e privacidade
 
 Por lidar com informações relacionadas à saúde, o sistema considera a proteção e a privacidade dos dados como aspectos importantes de seu desenvolvimento e utilização.
