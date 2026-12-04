@@ -42,6 +42,10 @@ O sistema possui dois ambientes independentes, permitindo a utilização oficial
 
 🔗 **[Acessar versão demonstrativa](https://adh-triagem.onrender.com)**
 
+> **🔑 Acesso e comportamento da demonstração:**
+> - **Credenciais de teste:** Usuário `admin` | Senha `admin`
+> - **Tempo de carregamento:** Como esta instância está hospedada no plano gratuito do Render, a aplicação entra em modo de suspensão após períodos de inatividade. O primeiro acesso pode levar alguns segundos enquanto uma tela de espera da plataforma inicializa o servidor.
+> - **Persistência e dados fictícios:** Os registros exibidos foram gerados artificialmente apenas para visualização. Por utilizar um banco SQLite embarcado em infraestrutura efêmera, **quaisquer dados inseridos durante os testes não são salvos permanentemente** e serão descartados quando o servidor reiniciar. Não insira informações reais ou pessoais.
 > **Observação:** Os dados disponibilizados na versão demonstrativa são fictícios e foram gerados com auxílio de inteligência artificial, não correspondendo a registros reais de participantes.
 
 > **Limitações da demonstração:** A instância demonstrativa destina-se exclusivamente à exploração das funcionalidades do sistema. Por se tratar de um ambiente de demonstração hospedado em infraestrutura que pode apresentar limitações de disponibilidade e persistência, os dados registrados durante os testes não devem ser considerados permanentes. A demonstração não deve ser utilizada para armazenar informações pessoais ou dados reais de saúde.
