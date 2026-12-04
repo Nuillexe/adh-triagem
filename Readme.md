@@ -10,12 +10,13 @@
 
 ## 📑 Índice
 
-- [Descrição do projeto](#-descrição-do-projeto)
-- [Contexto da Ação](#-contexto-da-ação)
+- [Descrição do projeto](#descrição-do-projeto)
+- [Contexto da Ação](#contexto-da-ação)
 - [Regras de Negócio e Controle de Acesso](#-regras-de-negócio-e-controle-de-acesso)
+- [Funcionalidades](#-funcionalidades)
 - [Status e Ambientes Disponíveis](#-status-e-ambientes-disponíveis)
+- [Organização e Fluxo de Branches](#-organização-e-fluxo-de-branches)
 - [Perspectivas de evolução](#-perspectivas-de-evolução)
-- [Funcionalidades e demonstração](#-funcionalidades-e-demonstração-da-aplicação)
 - [Arquitetura](#-arquitetura)
 - [Segurança e privacidade](#-segurança-e-privacidade)
 - [Screenshots](#-screenshots)
@@ -37,7 +38,15 @@ A ADH desenvolve um trabalho social voltado à promoção da saúde, à educaç�
 Para garantir agilidade durante os eventos e preservar a integridade dos dados coletados, o sistema adota dois fluxos de acesso:
 
 - **Fluxo público (sem autenticação):** permite que participantes e operadores voluntários acessem diretamente o formulário para cadastrar participantes e registrar medições, sem a necessidade de realizar login.
-- **Fluxo restrito (autenticado):** o acesso ao painel de estatísticas, à visualização dos registros consolidados e à exportação de relatórios em PDF é restrito a usuários autenticados, destinados à equipe administrativa da associação.  
+- **Fluxo restrito (autenticado):** o acesso ao painel de estatísticas, à visualização dos registros consolidados e à exportação de relatórios em PDF é restrito a usuários autenticados, destinados à equipe administrativa da associação.
+
+
+## ⚙️ Funcionalidades 
+
+- **Cadastro de participantes:** registro dos participantes e de suas informações de saúde coletadas durante a ação.
+- **Geração de estatísticas:** consolidação e apresentação dos dados registrados, auxiliando na análise das informações coletadas.
+- **Exportação de relatórios em PDF:** geração de documentos contendo os registros e as estatísticas da triagem.
+
 ## 🌐 Status e Ambientes Disponíveis
 
 O sistema possui dois ambientes independentes, permitindo a utilização oficial pela associação e a exploração pública de suas funcionalidades.
@@ -75,12 +84,6 @@ Entre as possíveis áreas de expansão, destacam-se:
 - **Gerenciamento de insumos:** controle dos insumos recebidos por meio de doações e de sua distribuição aos associados que necessitam.
 - **Gerenciamento de eventos:** organização das informações referentes aos eventos promovidos pela associação, incluindo participantes e triagens realizadas.
 - **Gerenciamento de triagens:** acompanhamento das triagens realizadas pelos associados, permitindo o registro e a consulta de medições e a observação da evolução de seus indicadores de saúde.
-
-## ⚙️ Funcionalidades e demonstração da aplicação
-
-- **Cadastro de participantes:** registro dos participantes e de suas informações de saúde coletadas durante a ação.
-- **Geração de estatísticas:** consolidação e apresentação dos dados registrados, auxiliando na análise das informações coletadas.
-- **Exportação de relatórios em PDF:** geração de documentos contendo os registros e as estatísticas da triagem.
 
 ## 🏛️ Arquitetura
 
