@@ -45,8 +45,10 @@ Para garantir agilidade durante os eventos e preservar a integridade dos dados c
 
 - **Cadastro de participantes:** registro dos participantes e de suas informações de saúde coletadas durante a ação.
 - **Geração de estatísticas:** consolidação e apresentação dos dados registrados, auxiliando na análise das informações coletadas.
-- **Exportação de relatórios em PDF:** geração de documentos contendo os registros e as estatísticas da triagem.
-
+- **Exportação de relatórios em PDF:** geração de documentos contendo os registros e as estatísticas da triagem. 
+  - 📄 [Visualizar modelo de relatório](docs/Relatorio-Exemplo)
+ 
+    
 ## 🌐 Status e Ambientes Disponíveis
 
 O sistema possui dois ambientes independentes, permitindo a utilização oficial pela associação e a exploração pública de suas funcionalidades.
