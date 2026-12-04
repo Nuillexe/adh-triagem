@@ -57,6 +57,14 @@ O sistema possui dois ambientes independentes, permitindo a utilização oficial
 
 > **Limitações da demonstração:** A instância demonstrativa destina-se exclusivamente à exploração das funcionalidades do sistema. Por se tratar de um ambiente de demonstração hospedado em infraestrutura que pode apresentar limitações de disponibilidade e persistência, os dados registrados durante os testes não devem ser considerados permanentes. A demonstração não deve ser utilizada para armazenar informações pessoais ou dados reais de saúde.
 
+## 🌿 Organização e Fluxo de Branches
+
+O repositório utiliza uma organização de branches para separar o desenvolvimento contínuo, a versão oficial de produção e o ambiente de demonstração.
+
+- **`dev` — Desenvolvimento:** branch destinada ao desenvolvimento contínuo, recebendo novas funcionalidades, correções e melhorias antes de sua integração à versão principal.
+- **`main` — Produção:** branch principal e estável do projeto, contendo o código validado e utilizado no ambiente oficial, hospedado na Vercel e integrado ao PostgreSQL (Neon).
+- **`demo` — Demonstração:** branch destinada à configuração do ambiente público de demonstração, utilizando SQLite e hospedagem no Render. Mantém as funcionalidades da aplicação com adaptações específicas de infraestrutura.
+
 ## 🚀 Perspectivas de evolução
 
 O sistema encontra-se em produção, mas seu desenvolvimento prevê futuras expansões para atender às novas necessidades da ADH. A evolução do software dependerá de um levantamento e refinamento dos requisitos, visando ampliar as funcionalidades e apoiar outras atividades da associação.
