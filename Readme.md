@@ -12,6 +12,7 @@
 
 - [Descrição do projeto](#-descrição-do-projeto)
 - [Contexto da Ação](#-contexto-da-ação)
+- [Regras de Negócio e Controle de Acesso](#-regras-de-negócio-e-controle-de-acesso)
 - [Status e Ambientes Disponíveis](#-status-e-ambientes-disponíveis)
 - [Perspectivas de evolução](#-perspectivas-de-evolução)
 - [Funcionalidades e demonstração](#-funcionalidades-e-demonstração-da-aplicação)
@@ -31,6 +32,12 @@ Durante a ação comunitária, os dados coletados também foram utilizados para 
 
 A ADH desenvolve um trabalho social voltado à promoção da saúde, à educação em diabetes e ao apoio a pessoas que enfrentam dificuldades no acesso a um atendimento de saúde adequado.
 
+## 🔐 Regras de Negócio e Controle de Acesso
+
+Para garantir agilidade durante os eventos e preservar a integridade dos dados coletados, o sistema adota dois fluxos de acesso:
+
+- **Fluxo público (sem autenticação):** permite que participantes e operadores voluntários acessem diretamente o formulário para cadastrar participantes e registrar medições, sem a necessidade de realizar login.
+- **Fluxo restrito (autenticado):** o acesso ao painel de estatísticas, à visualização dos registros consolidados e à exportação de relatórios em PDF é restrito a usuários autenticados, destinados à equipe administrativa da associação.  
 ## 🌐 Status e Ambientes Disponíveis
 
 O sistema possui dois ambientes independentes, permitindo a utilização oficial pela associação e a exploração pública de suas funcionalidades.
